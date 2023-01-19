@@ -58,14 +58,16 @@ would cause unpredictable behavior.
 ## Config File
 The configuration file is in INI style and kept in the local working directory
 in a hidden directory named ".msync/config.ini". Their usage should be clear.
-
+```
 host       = 192.168.1.77
 remotePath = /var/www/html
 user       =
 sshKeyPath = ~/.ssh/id_rsa
 password   =
-
+```
 These will require explanation (soon).
+```
 IGNORE_REGEX
 NEVER_HASH
 NO_PUSH_REGEX
+```
