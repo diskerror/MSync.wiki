@@ -4,9 +4,7 @@ changes to both directories must be kept. This poses a problem for utilities
 like rsync where there are three (afaik) choices from the remote directory. 1) skip the newer files in the remote directory and not know what was sent, 2) write over them (not good), and 3) check a list of changes to be done from a
 change report, such as using “rsync -in src dest”.
 
-This program also ignores files asymmetrically. For instance, files in a direc-
-tory named "cache" in the remote directory might need to be in the local direc-
-tory so that a step debugger can see them and step through them locally, but
+This program also ignores files asymmetrically. For instance, files in a directory named "cache" in the remote directory might need to be in the local directory so that a step debugger can see them and step through them locally, but
 should not be pushed back to the remote directory as any change to those files,
 possibly copied from another remote directory used for development testing,
 would cause unpredictable behavior.
